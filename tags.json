@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "shortz",
+  "kind": "instrument",
+  "style": "experimental",
+  "family": "Synth",
+  "tags": [
+    "circuit-bent",
+    "glitch",
+    "lo-fi",
+    "chiptune",
+    "fm",
+    "wavetable",
+    "step-sequencer",
+    "patch-bay"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

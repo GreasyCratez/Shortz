@@ -1,0 +1,18 @@
+{
+  "name": "Shortz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Shtz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/shortz-arm32.so",
+  "file64": "VST/shortz-arm64.so",
+  "description": "Circuit bent synthesizer: eight small digital sound chips (square and noise, four operator FM, wavetable, phase distortion, speech, toy sample ROM, plucked string, additive) on one board, two at a time, up to six voices. Seventeen bends act on the chips themselves: clock, address and data lines, loops, supply starve, crash, feedback and more, with a touch contact plate, an eight way patch bay, a 16 step bend sequencer and ZAP and HEAL keys.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
